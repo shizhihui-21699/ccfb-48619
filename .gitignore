@@ -16,3 +16,9 @@ node_modules/
 __pycache__/
 .venv/
 venv/
+
+# Go build & run outputs
+/bin/
+/out/
+*.test
+*.out

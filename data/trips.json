@@ -1,0 +1,220 @@
+[
+  {
+    "id": "T-20261207-001",
+    "date": "2026-12-07",
+    "entry_station": "S01",
+    "exit_station": "S02",
+    "vehicle": { "plate": "京A10001", "kind": "passenger", "car_class": 1, "seats": 5 },
+    "reads": [
+      { "gantry_id": "G01", "time": "08:01:12" },
+      { "gantry_id": "G02", "time": "08:05:03" },
+      { "gantry_id": "G03", "time": "08:08:40" },
+      { "gantry_id": "G04", "time": "08:12:55" },
+      { "gantry_id": "G05", "time": "08:16:10" }
+    ],
+    "note": "北线全程全部门架正常读取，标准唯一路径"
+  },
+  {
+    "id": "T-20261207-002",
+    "date": "2026-12-07",
+    "entry_station": "S01",
+    "exit_station": "S02",
+    "vehicle": { "plate": "京A10002", "kind": "passenger", "car_class": 1, "seats": 5 },
+    "reads": [
+      { "gantry_id": "G01", "time": "08:20:01" },
+      { "gantry_id": "G02", "time": "08:23:40" },
+      { "gantry_id": "G04", "time": "08:31:12" },
+      { "gantry_id": "G05", "time": "08:34:20" }
+    ],
+    "note": "G03 漏读，需在 G02->G04 之间还原出经 G03 的区间"
+  },
+  {
+    "id": "T-20261207-003",
+    "date": "2026-12-07",
+    "entry_station": "S01",
+    "exit_station": "S04",
+    "vehicle": { "plate": "京A10003", "kind": "passenger", "car_class": 1, "seats": 5 },
+    "reads": [],
+    "note": "城西到海东存在三条路线（北+东/西+南/中央弦线），门架全漏读，按最小费额兜底"
+  },
+  {
+    "id": "T-20261207-004",
+    "date": "2026-12-07",
+    "entry_station": "S01",
+    "exit_station": "S04",
+    "vehicle": { "plate": "京B20004", "kind": "passenger", "car_class": 2, "seats": 15 },
+    "reads": [
+      { "gantry_id": "G01", "time": "09:02:11" },
+      { "gantry_id": "G02", "time": "09:05:49" },
+      { "gantry_id": "G03", "time": "09:09:20" },
+      { "gantry_id": "G17", "time": "09:12:05" },
+      { "gantry_id": "G18", "time": "09:14:40" },
+      { "gantry_id": "G08", "time": "09:22:31" },
+      { "gantry_id": "G09", "time": "09:26:10" },
+      { "gantry_id": "G10", "time": "09:29:36" }
+    ],
+    "voucher": {
+      "id": "VC-20261207-004",
+      "type": "paper_toll_voucher",
+      "status": "verified",
+      "claimed_path": ["S01", "G01", "G02", "G03", "G17", "G18", "S05", "G19", "G20", "G08", "G09", "G10", "G11", "S04"],
+      "note": "车主持服务区纸质通行券及行车视频截图，证明走中央联络线，已复核",
+      "verified_by": "清分中心复核员-王工",
+      "verified_at": "2026-12-07T11:20:00+08:00"
+    },
+    "note": "凭证已核验，按凭证主张的中央弦线路径改道计费（高于最小兜底费）"
+  },
+  {
+    "id": "T-20261207-005",
+    "date": "2026-12-07",
+    "entry_station": "S01",
+    "exit_station": "S04",
+    "vehicle": { "plate": "京B20005", "kind": "passenger", "car_class": 1, "seats": 7 },
+    "reads": [],
+    "voucher": {
+      "id": "VC-20261207-005",
+      "type": "appeal_evidence",
+      "status": "pending",
+      "claimed_path": ["S01", "G01", "G02", "G03", "G17", "G18", "S05", "G19", "G20", "G08", "G09", "G10", "G11", "S04"],
+      "note": "车主申诉实际走中央联络线并上传照片，凭证待核验"
+    },
+    "note": "凭证未核验：先按最小费额兜底清分，登记差异台账，核验后补收"
+  },
+  {
+    "id": "T-20261207-006",
+    "date": "2026-12-07",
+    "entry_station": "S07",
+    "exit_station": "S03",
+    "vehicle": { "plate": "冀C30006", "kind": "truck", "axles": 3, "total_weight_t": 27.0 },
+    "reads": [
+      { "gantry_id": "G26", "time": "07:40:00" },
+      { "gantry_id": "G24", "time": "07:50:12" }
+    ],
+    "note": "3轴货车总重27吨（等于3轴参考重量，无计重附加），G25漏读，走西山支线O5"
+  },
+  {
+    "id": "T-20261207-007",
+    "date": "2026-12-07",
+    "entry_station": "S08",
+    "exit_station": "S02",
+    "vehicle": { "plate": "冀C30007", "kind": "truck", "axles": 6, "total_weight_t": 55.0 },
+    "reads": [
+      { "gantry_id": "G27", "time": "06:55:20" },
+      { "gantry_id": "G18", "time": "07:05:41" },
+      { "gantry_id": "G17", "time": "07:08:10" },
+      { "gantry_id": "G03", "time": "07:11:02" },
+      { "gantry_id": "G04", "time": "07:15:30" },
+      { "gantry_id": "G05", "time": "07:18:44" }
+    ],
+    "note": "6轴货车55吨（超6轴参考49吨6吨），机场线+中央联络(O4)接北线(O1)，G28漏读，轴型+总重联合计费"
+  },
+  {
+    "id": "T-20261207-008",
+    "date": "2026-12-07",
+    "entry_station": "S03",
+    "exit_station": "S04",
+    "vehicle": { "plate": "鲁D40008", "kind": "truck", "axles": 5, "total_weight_t": 42.0 },
+    "reads": [
+      { "gantry_id": "G06", "time": "10:10:00" },
+      { "gantry_id": "G07", "time": "10:13:40" },
+      { "gantry_id": "G08", "time": "10:16:50" },
+      { "gantry_id": "G09", "time": "10:21:00" },
+      { "gantry_id": "G10", "time": "10:24:20" },
+      { "gantry_id": "G11", "time": "10:28:40" }
+    ],
+    "green": {
+      "declared": true,
+      "cert_id": "LJ-LV-2026-1108",
+      "cargo": "鲜活蔬菜（大白菜、萝卜）",
+      "spot_check": { "result": "pass", "reason": "抽查单证、货物与预约信息一致，符合绿通免费目录", "inspector": "路检组-王强", "at": "2026-12-07T14:00:00+08:00" }
+    },
+    "note": "合法绿通车，当期免费；抽查合格，不追缴"
+  },
+  {
+    "id": "T-20261207-009",
+    "date": "2026-12-07",
+    "entry_station": "S01",
+    "exit_station": "S04",
+    "vehicle": { "plate": "鲁D40009", "kind": "truck", "axles": 4, "total_weight_t": 38.0 },
+    "reads": [
+      { "gantry_id": "G01", "time": "11:05:00" },
+      { "gantry_id": "G02", "time": "11:08:30" },
+      { "gantry_id": "G03", "time": "11:12:00" },
+      { "gantry_id": "G17", "time": "11:14:40" },
+      { "gantry_id": "G18", "time": "11:17:10" },
+      { "gantry_id": "G08", "time": "11:25:00" },
+      { "gantry_id": "G09", "time": "11:28:30" },
+      { "gantry_id": "G10", "time": "11:32:00" }
+    ],
+    "green": {
+      "declared": true,
+      "cert_id": "LJ-LV-2026-1121",
+      "cargo": "申报：鲜活水产品",
+      "spot_check": { "result": "fail", "reason": "事后抽查发现车厢内为普通日用百货，不符合鲜活农产品免费目录，属伪报绿通", "inspector": "路检组-李娜", "at": "2026-12-07T15:40:00+08:00" }
+    },
+    "note": "伪报绿通：当期先免费，抽查不合格后按普通4轴货车沿还原路径生成追缴单并分账"
+  },
+  {
+    "id": "T-20261207-010",
+    "date": "2026-12-07",
+    "entry_station": "S01",
+    "exit_station": "S02",
+    "vehicle": { "plate": "京A10010", "kind": "passenger", "car_class": 1, "seats": 4 },
+    "reads": [
+      { "gantry_id": "G01", "time": "12:00:00" },
+      { "gantry_id": "G02", "time": "12:03:30" },
+      { "gantry_id": "G99", "time": "12:07:00" },
+      { "gantry_id": "G04", "time": "12:12:00" }
+    ],
+    "note": "上报了路网中不存在的门架 G99（疑似邻省编号映射错误/脏数据），无法还原，挂起"
+  },
+  {
+    "id": "T-20261207-011",
+    "date": "2026-12-07",
+    "entry_station": "S02",
+    "exit_station": "S09",
+    "vehicle": { "plate": "冀C30011", "kind": "truck" },
+    "reads": [
+      { "gantry_id": "G29", "time": "13:10:00" },
+      { "gantry_id": "G30", "time": "13:13:20" }
+    ],
+    "note": "货车入口称重/车型数据未上传，轴数与总重缺失，无法按规则计费，挂起待补"
+  },
+  {
+    "id": "T-20261207-012",
+    "date": "2026-12-07",
+    "entry_station": "S02",
+    "exit_station": "S03",
+    "vehicle": { "plate": "京A10012", "kind": "passenger", "car_class": 1, "seats": 5 },
+    "reads": [
+      { "gantry_id": "G15", "time": "09:40:00" }
+    ],
+    "note": "东港北到西江三条路线，仅海东联络线 G15 被读到，该观测点唯一指向 东联络+南線 路线，高置信还原"
+  },
+  {
+    "id": "T-20261207-013",
+    "date": "2026-12-07",
+    "entry_station": "S03",
+    "exit_station": "S02",
+    "vehicle": { "plate": "京A10013", "kind": "passenger", "car_class": 1, "seats": 5 },
+    "reads": [],
+    "note": "西江到东港北反向多路径且无门架记录，最小费额兜底（城西联络O4+北线O1）"
+  },
+  {
+    "id": "T-20261207-014",
+    "date": "2026-12-07",
+    "entry_station": "S06",
+    "exit_station": "S10",
+    "vehicle": { "plate": "辽E50014", "kind": "truck", "axles": 2, "total_weight_t": 16.0 },
+    "reads": [
+      { "gantry_id": "G31", "time": "16:02:00" },
+      { "gantry_id": "G32", "time": "16:05:30" }
+    ],
+    "green": {
+      "declared": true,
+      "cert_id": "LJ-LV-2026-1130",
+      "cargo": "鲜活水产（鱼虾）"
+    },
+    "note": "绿通申报车，尚无抽查结论；抽样命中则进入待检队列，未命中则当日免费清分"
+  }
+]

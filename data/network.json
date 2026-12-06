@@ -1,0 +1,154 @@
+{
+  "name": "示例省域高速清分路网（32门架）",
+  "region": "demo-province",
+  "nodes": [
+    { "id": "S01", "type": "station", "name": "城西收费站" },
+    { "id": "S02", "type": "station", "name": "东港北收费站" },
+    { "id": "S03", "type": "station", "name": "西江收费站" },
+    { "id": "S04", "type": "station", "name": "海东收费站" },
+    { "id": "S05", "type": "station", "name": "中央收费站" },
+    { "id": "S06", "type": "station", "name": "海港收费站" },
+    { "id": "S07", "type": "station", "name": "西山收费站" },
+    { "id": "S08", "type": "station", "name": "机场收费站" },
+    { "id": "S09", "type": "station", "name": "经开收费站" },
+    { "id": "S10", "type": "station", "name": "北港收费站" },
+
+    { "id": "G01", "type": "gantry", "name": "北线-城西1号门架", "read_prob": 0.92 },
+    { "id": "G02", "type": "gantry", "name": "北线-城西2号门架", "read_prob": 0.9 },
+    { "id": "G03", "type": "gantry", "name": "北线-中央枢纽门架", "read_prob": 0.88 },
+    { "id": "G04", "type": "gantry", "name": "北线-东港1号门架", "read_prob": 0.9 },
+    { "id": "G05", "type": "gantry", "name": "北线-东港2号门架", "read_prob": 0.91 },
+
+    { "id": "G06", "type": "gantry", "name": "南线-西江1号门架", "read_prob": 0.9 },
+    { "id": "G07", "type": "gantry", "name": "南线-西江2号门架", "read_prob": 0.89 },
+    { "id": "G08", "type": "gantry", "name": "南线-中央枢纽门架", "read_prob": 0.87 },
+    { "id": "G09", "type": "gantry", "name": "南线-海东1号门架", "read_prob": 0.9 },
+    { "id": "G10", "type": "gantry", "name": "南线-海东2号门架", "read_prob": 0.9 },
+    { "id": "G11", "type": "gantry", "name": "南线-海东3号门架", "read_prob": 0.92 },
+
+    { "id": "G12", "type": "gantry", "name": "城西联络线1号门架", "read_prob": 0.9 },
+    { "id": "G13", "type": "gantry", "name": "城西联络线2号门架", "read_prob": 0.9 },
+
+    { "id": "G14", "type": "gantry", "name": "海东联络线1号门架", "read_prob": 0.91 },
+    { "id": "G15", "type": "gantry", "name": "海东联络线2号门架", "read_prob": 0.9 },
+    { "id": "G16", "type": "gantry", "name": "海东联络线3号门架", "read_prob": 0.9 },
+
+    { "id": "G17", "type": "gantry", "name": "中央联络线1号门架", "read_prob": 0.88 },
+    { "id": "G18", "type": "gantry", "name": "中央联络线2号门架", "read_prob": 0.9 },
+    { "id": "G19", "type": "gantry", "name": "中央联络线3号门架", "read_prob": 0.86 },
+    { "id": "G20", "type": "gantry", "name": "中央联络线4号门架", "read_prob": 0.9 },
+
+    { "id": "G21", "type": "gantry", "name": "海湾线1号门架", "read_prob": 0.9 },
+    { "id": "G22", "type": "gantry", "name": "海湾线2号门架", "read_prob": 0.9 },
+    { "id": "G23", "type": "gantry", "name": "海湾线3号门架", "read_prob": 0.91 },
+
+    { "id": "G24", "type": "gantry", "name": "西山线1号门架", "read_prob": 0.85 },
+    { "id": "G25", "type": "gantry", "name": "西山线2号门架", "read_prob": 0.84 },
+    { "id": "G26", "type": "gantry", "name": "西山线3号门架", "read_prob": 0.88 },
+
+    { "id": "G27", "type": "gantry", "name": "机场线1号门架", "read_prob": 0.9 },
+    { "id": "G28", "type": "gantry", "name": "机场线2号门架", "read_prob": 0.87 },
+
+    { "id": "G29", "type": "gantry", "name": "经开线1号门架", "read_prob": 0.92 },
+    { "id": "G30", "type": "gantry", "name": "经开线2号门架", "read_prob": 0.9 },
+
+    { "id": "G31", "type": "gantry", "name": "北港线1号门架", "read_prob": 0.9 },
+    { "id": "G32", "type": "gantry", "name": "北港线2号门架", "read_prob": 0.9 }
+  ],
+  "owners": [
+    {
+      "id": "O1",
+      "name": "江北高速运营有限公司",
+      "car_fen_per_km": { "1": 50, "2": 75, "3": 100, "4": 125 },
+      "truck_axle_fen_per_km": { "2": 80, "3": 120, "4": 160, "5": 200, "6": 240 },
+      "weight_ref_tons_by_axle": { "2": 18, "3": 27, "4": 36, "5": 43, "6": 49 },
+      "weight_fen_per_ton_km": 3
+    },
+    {
+      "id": "O2",
+      "name": "江南路桥集团有限公司",
+      "car_fen_per_km": { "1": 45, "2": 68, "3": 90, "4": 112 },
+      "truck_axle_fen_per_km": { "2": 75, "3": 110, "4": 145, "5": 180, "6": 215 },
+      "weight_ref_tons_by_axle": { "2": 18, "3": 27, "4": 36, "5": 43, "6": 49 },
+      "weight_fen_per_ton_km": 2
+    },
+    {
+      "id": "O3",
+      "name": "海湾高速股份有限公司",
+      "car_fen_per_km": { "1": 55, "2": 83, "3": 110, "4": 138 },
+      "truck_axle_fen_per_km": { "2": 90, "3": 130, "4": 170, "5": 210, "6": 250 },
+      "weight_ref_tons_by_axle": { "2": 18, "3": 27, "4": 36, "5": 43, "6": 49 },
+      "weight_fen_per_ton_km": 4
+    },
+    {
+      "id": "O4",
+      "name": "中原交通投资集团有限公司",
+      "car_fen_per_km": { "1": 48, "2": 72, "3": 96, "4": 120 },
+      "truck_axle_fen_per_km": { "2": 85, "3": 125, "4": 165, "5": 205, "6": 245 },
+      "weight_ref_tons_by_axle": { "2": 18, "3": 27, "4": 36, "5": 43, "6": 49 },
+      "weight_fen_per_ton_km": 3
+    },
+    {
+      "id": "O5",
+      "name": "西山旅游高速公路有限公司",
+      "car_fen_per_km": { "1": 42, "2": 63, "3": 84, "4": 105 },
+      "truck_axle_fen_per_km": { "2": 70, "3": 100, "4": 130, "5": 160, "6": 190 },
+      "weight_ref_tons_by_axle": { "2": 18, "3": 27, "4": 36, "5": 43, "6": 49 },
+      "weight_fen_per_ton_km": 2
+    }
+  ],
+  "links": [
+    { "id": "L01", "from": "S01", "to": "G01", "owner_id": "O1", "length_m": 3200 },
+    { "id": "L02", "from": "G01", "to": "G02", "owner_id": "O1", "length_m": 4100 },
+    { "id": "L03", "from": "G02", "to": "G03", "owner_id": "O1", "length_m": 3800 },
+    { "id": "L04", "from": "G03", "to": "G04", "owner_id": "O1", "length_m": 4500 },
+    { "id": "L05", "from": "G04", "to": "G05", "owner_id": "O1", "length_m": 3600 },
+    { "id": "L06", "from": "G05", "to": "S02", "owner_id": "O1", "length_m": 2900 },
+
+    { "id": "L07", "from": "S03", "to": "G06", "owner_id": "O2", "length_m": 3500 },
+    { "id": "L08", "from": "G06", "to": "G07", "owner_id": "O2", "length_m": 4000 },
+    { "id": "L09", "from": "G07", "to": "G08", "owner_id": "O2", "length_m": 3300 },
+    { "id": "L10", "from": "G08", "to": "G09", "owner_id": "O2", "length_m": 4200 },
+    { "id": "L11", "from": "G09", "to": "G10", "owner_id": "O2", "length_m": 3700 },
+    { "id": "L12", "from": "G10", "to": "G11", "owner_id": "O2", "length_m": 4400 },
+    { "id": "L13", "from": "G11", "to": "S04", "owner_id": "O2", "length_m": 3000 },
+
+    { "id": "L14", "from": "S01", "to": "G12", "owner_id": "O4", "length_m": 5000 },
+    { "id": "L15", "from": "G12", "to": "G13", "owner_id": "O4", "length_m": 4600 },
+    { "id": "L16", "from": "G13", "to": "S03", "owner_id": "O4", "length_m": 3400 },
+
+    { "id": "L17", "from": "S02", "to": "G14", "owner_id": "O3", "length_m": 4800 },
+    { "id": "L18", "from": "G14", "to": "G15", "owner_id": "O3", "length_m": 4200 },
+    { "id": "L19", "from": "G15", "to": "G16", "owner_id": "O3", "length_m": 5100 },
+    { "id": "L20", "from": "G16", "to": "S04", "owner_id": "O3", "length_m": 3800 },
+
+    { "id": "L21", "from": "G03", "to": "G17", "owner_id": "O4", "length_m": 3000 },
+    { "id": "L22", "from": "G17", "to": "G18", "owner_id": "O4", "length_m": 3200 },
+    { "id": "L23", "from": "G18", "to": "S05", "owner_id": "O4", "length_m": 2800 },
+    { "id": "L24", "from": "S05", "to": "G19", "owner_id": "O4", "length_m": 2600 },
+    { "id": "L25", "from": "G19", "to": "G20", "owner_id": "O4", "length_m": 3100 },
+    { "id": "L26", "from": "G20", "to": "G08", "owner_id": "O4", "length_m": 3400 },
+
+    { "id": "L27", "from": "S04", "to": "G21", "owner_id": "O3", "length_m": 4000 },
+    { "id": "L28", "from": "G21", "to": "G22", "owner_id": "O3", "length_m": 4500 },
+    { "id": "L29", "from": "G22", "to": "G23", "owner_id": "O3", "length_m": 3800 },
+    { "id": "L30", "from": "G23", "to": "S06", "owner_id": "O3", "length_m": 3200 },
+
+    { "id": "L31", "from": "S03", "to": "G24", "owner_id": "O5", "length_m": 5500 },
+    { "id": "L32", "from": "G24", "to": "G25", "owner_id": "O5", "length_m": 4800 },
+    { "id": "L33", "from": "G25", "to": "G26", "owner_id": "O5", "length_m": 4200 },
+    { "id": "L34", "from": "G26", "to": "S07", "owner_id": "O5", "length_m": 3600 },
+
+    { "id": "L35", "from": "S05", "to": "G27", "owner_id": "O4", "length_m": 3500 },
+    { "id": "L36", "from": "G27", "to": "G28", "owner_id": "O4", "length_m": 3000 },
+    { "id": "L37", "from": "G28", "to": "S08", "owner_id": "O4", "length_m": 2500 },
+
+    { "id": "L38", "from": "S02", "to": "G29", "owner_id": "O1", "length_m": 3800 },
+    { "id": "L39", "from": "G29", "to": "G30", "owner_id": "O1", "length_m": 3400 },
+    { "id": "L40", "from": "G30", "to": "S09", "owner_id": "O1", "length_m": 2800 },
+
+    { "id": "L41", "from": "S06", "to": "G31", "owner_id": "O3", "length_m": 4000 },
+    { "id": "L42", "from": "G31", "to": "G32", "owner_id": "O3", "length_m": 3600 },
+    { "id": "L43", "from": "G32", "to": "S10", "owner_id": "O3", "length_m": 3000 }
+  ]
+}
